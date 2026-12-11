@@ -17,7 +17,7 @@ int countEmpty(const int a[], int n) {
 }
 
 int main() {
-	const int n = 5
+	const int n{5};
 	
     int places[n];
 

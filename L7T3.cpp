@@ -17,16 +17,18 @@ int countEmpty(const int a[], int n) {
 }
 
 int main() {
-    int places[5];
+	const int n = 5
+	
+    int places[n];
 
-    for (int i = 0; i < 5; i++) {
+    for (int i = 0; i < n; i++) {
         cin >> places[i];
         if (places[i] < 0 || places[i] > 100) {
             return 1;
         }
     }
 
-    cout << countEmpty(places, 5);
+    cout << countEmpty(places, n);
 
     return 0;
 }
